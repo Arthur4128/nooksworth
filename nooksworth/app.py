@@ -1,4 +1,4 @@
-"""The floating "A" button and Dona Gaveta herself. Standard library only."""
+"""The floating "A" button and Nooksworth herself. Standard library only."""
 from __future__ import annotations
 
 import argparse
@@ -16,7 +16,7 @@ from pathlib import Path
 from .core import FOLDER_NAMES, Journal, make_plan
 from .drawers import DrawerWindow
 
-HOME = Path.home() / ".dona-gaveta"
+HOME = Path.home() / ".nooksworth"
 SEE_THROUGH = "#010203"
 WOOD, WOOD_DARK, CREAM, BRASS, INK, CORAL = (
     "#2f8f83", "#1f655d", "#fff4dc", "#f2b134", "#20302e", "#ef6f5e")
@@ -24,7 +24,7 @@ AUTO_EVERY_MS = 60_000
 
 TEXT = {
     "pt": {
-        "hello": "Oi! Eu sou a Dona Gaveta.\nEstou olhando seus Downloads…",
+        "hello": "Oi! Eu sou a Nooksworth.\nEstou olhando seus Downloads…",
         "plan": "Achei {n} arquivos soltos:\n{detail}\nPosso guardar?",
         "clean": "Está tudo arrumadinho!\nNão tem nada solto.",
         "working": "Guardando nas gavetas…",
@@ -41,7 +41,7 @@ TEXT = {
         "more": "e mais {n}", "drawers": "Abrir mais gavetas",
     },
     "en": {
-        "hello": "Hi! I'm Dona Gaveta.\nLooking at your Downloads…",
+        "hello": "Hi! I'm Nooksworth.\nLooking at your Downloads…",
         "plan": "I found {n} loose files:\n{detail}\nShall I put them away?",
         "clean": "Everything is tidy!\nNothing is lying around.",
         "working": "Filling the drawers…",
@@ -116,7 +116,7 @@ class App:
         self.message = ""
 
         self.root = tk.Tk()
-        self.root.title("Dona Gaveta")
+        self.root.title("Nooksworth")
         # Windows display zoom: fonts already follow it, so the drawing must too.
         self.zoom = max(1.0, self.root.winfo_fpixels("1i") / 96)
         self.BUTTON, self.WIDTH, self.HEIGHT = (
@@ -399,12 +399,12 @@ def only_one_running():
     if sys.platform != "win32":
         return True
     kernel = ctypes.WinDLL("kernel32", use_last_error=True)
-    only_one_running.handle = kernel.CreateMutexW(None, False, "Local\\DonaGaveta")
+    only_one_running.handle = kernel.CreateMutexW(None, False, "Local\\Nooksworth")
     return ctypes.get_last_error() != 183  # ERROR_ALREADY_EXISTS
 
 
 def main():
-    parser = argparse.ArgumentParser(prog="gaveta", description="Tidies loose files.")
+    parser = argparse.ArgumentParser(prog="nooksworth", description="Tidies loose files.")
     parser.add_argument("--folder", type=Path, help="folder to tidy (default: Downloads)")
     parser.add_argument("--language", choices=sorted(TEXT), help="default: Windows language")
     options = parser.parse_args()

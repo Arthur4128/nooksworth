@@ -17,7 +17,7 @@ WOOD, WOOD_DARK, CREAM, INK, CORAL = "#2f8f83", "#1f655d", "#fff4dc", "#20302e",
 
 TEXT = {
     "pt": {
-        "title": "Dona Gaveta · mais gavetas", "ready": "Escolha uma ação acima.",
+        "title": "Nooksworth · mais gavetas", "ready": "Escolha uma ação acima.",
         "wait": "Só um instante…", "problem": "Não deu certo: {e}", "count": "{n} resultados.",
         "space": "Espaço", "space_info": "O que está ocupando mais espaço. Dois cliques mostram o arquivo.",
         "copies": "Cópias", "copies_info": "Arquivos idênticos com mais de 1 MB, em qualquer subpasta.",
@@ -44,7 +44,7 @@ TEXT = {
         "brought": "Recuperei {n} arquivos em:\n{folder}", "choose_one": "Escolha uma versão na lista.",
     },
     "en": {
-        "title": "Dona Gaveta · more drawers", "ready": "Choose an action above.",
+        "title": "Nooksworth · more drawers", "ready": "Choose an action above.",
         "wait": "Just a moment…", "problem": "That did not work: {e}", "count": "{n} results.",
         "space": "Space", "space_info": "What takes the most space. Double-click to show the file.",
         "copies": "Copies", "copies_info": "Identical files over 1 MB, in any subfolder.",
@@ -89,8 +89,8 @@ class DrawerWindow:
         w.minsize(round(700 * zoom), round(400 * zoom))
         w.protocol("WM_DELETE_WINDOW", w.withdraw)
         style = ttk.Style(w)
-        style.configure("Gaveta.Treeview", rowheight=round(24 * zoom), font=("Segoe UI", 10))
-        style.configure("Gaveta.Treeview.Heading", font=("Segoe UI", 10, "bold"))
+        style.configure("Nooksworth.Treeview", rowheight=round(24 * zoom), font=("Segoe UI", 10))
+        style.configure("Nooksworth.Treeview.Heading", font=("Segoe UI", 10, "bold"))
         side = tk.Frame(w, bg=WOOD_DARK)
         side.pack(side="left", fill="y")
         self.tabs = {}
@@ -114,7 +114,7 @@ class DrawerWindow:
         self.status.pack(side="bottom", fill="x", pady=(8, 0))
         box = tk.Frame(main)
         box.pack(fill="both", expand=True)
-        self.table = ttk.Treeview(box, show="headings", style="Gaveta.Treeview")
+        self.table = ttk.Treeview(box, show="headings", style="Nooksworth.Treeview")
         scroll = ttk.Scrollbar(box, command=self.table.yview)
         self.table.configure(yscrollcommand=scroll.set)
         scroll.pack(side="right", fill="y")

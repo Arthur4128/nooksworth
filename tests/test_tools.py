@@ -5,8 +5,8 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from gaveta import tools
-from gaveta.core import Journal
+from nooksworth import tools
+from nooksworth.core import Journal
 
 on_windows = unittest.skipUnless(sys.platform == "win32", "Windows only")
 

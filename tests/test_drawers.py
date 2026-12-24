@@ -6,7 +6,7 @@ import tkinter as tk
 import unittest
 from pathlib import Path
 
-from gaveta.drawers import DRAWERS, TEXT, DrawerWindow
+from nooksworth.drawers import DRAWERS, TEXT, DrawerWindow
 
 
 @unittest.skipUnless(sys.platform == "win32", "Windows only")

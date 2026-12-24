@@ -1,7 +1,7 @@
 """The other drawers: things Windows does not do, or hides well.
 
 Everything here only looks, except renaming (which can be undone) and snapshots
-(which write only inside Dona Gaveta's own folder or a new folder).
+(which write only inside Nooksworth's own folder or a new folder).
 Nothing closes a program, deletes a file or changes a Windows setting.
 """
 from __future__ import annotations

@@ -1,6 +1,6 @@
-# 🗄️ Dona Gaveta
+# 🗄️ Nooksworth
 
-**A little chest of drawers on your Windows desktop that does what Windows doesn't, or hides.**
+**Nooksworth is a little chest of drawers on your Windows desktop that does what Windows doesn't, or hides.**
 
 Click the floating **A** button, see what she found, click **Tidy up**. Don't like it? Click **Undo** and every file goes back. She speaks English and Portuguese, following your Windows language.
 
@@ -42,7 +42,7 @@ powershell -ExecutionPolicy Bypass -File .\install.ps1
 
 It only creates a shortcut on your Desktop. Open it and click the **A**. You can drag the button anywhere.
 
-**To remove it:** click *Quit*, then delete the shortcut, the folder you extracted, and `.dona-gaveta` in your user folder (this last one holds the undo history).
+**To remove it:** click *Quit*, then delete the shortcut, the folder you extracted, and `.nooksworth` in your user folder (this last one holds the undo history).
 
 ## 📁 What goes where
 
@@ -50,12 +50,12 @@ Images, Videos, Audio, Documents, Spreadsheets, Archives, Installers, Others and
 
 **She leaves alone:** folders and everything inside them, shortcuts, hidden files, unfinished downloads, cloud-only files, and anything less than a minute old.
 
-Another folder: `python -m gaveta --folder "D:\Scans"`
+Another folder: `python -m nooksworth --folder "D:\Scans"`
 
 ## ⚠️ Good to know
 
 - *Space*, *Copies* and *Time tunnel* skip `node_modules`, `.git`, virtual environments, AppData and cloud-only files.
-- *Time tunnel* keeps its copies in `.dona-gaveta` in your user folder, on the same disk. It leaves out files over 100 MB. It is not a backup: if the disk fails, the versions go with it.
+- *Time tunnel* keeps its copies in `.nooksworth` in your user folder, on the same disk. It leaves out files over 100 MB. It is not a backup: if the disk fails, the versions go with it.
 - *Locked file* and *Ports* may show `?` for programs run by the administrator.
 - *Startup* covers the Run keys and the Startup folders, not services or scheduled tasks.
 

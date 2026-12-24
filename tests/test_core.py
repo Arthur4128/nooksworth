@@ -6,7 +6,7 @@ import unittest
 from unittest import mock
 from pathlib import Path
 
-from gaveta.core import Journal, Move, make_plan
+from nooksworth.core import Journal, Move, make_plan
 
 LATER = time.time() + 3600  # pretend an hour has passed, so new test files are "settled"
 
@@ -130,7 +130,7 @@ class TidyTest(unittest.TestCase):
         self.assertTrue(first.exists() and second.exists())
 
     def test_order_does_not_depend_on_the_clock(self):
-        with mock.patch("gaveta.core.time.time_ns", return_value=5):
+        with mock.patch("nooksworth.core.time.time_ns", return_value=5):
             for name in "abcdef":
                 self.put(name + ".jpg", name)
                 self.journal.apply(self.plan())

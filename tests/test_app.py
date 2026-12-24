@@ -6,7 +6,7 @@ import tkinter as tk
 import unittest
 from pathlib import Path
 
-from gaveta.app import TEXT, App
+from nooksworth.app import TEXT, App
 
 
 class WindowTest(unittest.TestCase):
@@ -19,7 +19,7 @@ class WindowTest(unittest.TestCase):
         for name in ("a.jpg", "b.pdf", "c.mp4"):
             (self.folder / name).write_text(name)
         # Files count as "fresh" for a minute after creation, so relax that here.
-        import gaveta.core as core
+        import nooksworth.core as core
         original = core.SETTLE_SECONDS
         core.SETTLE_SECONDS = -5
         self.addCleanup(setattr, core, "SETTLE_SECONDS", original)
