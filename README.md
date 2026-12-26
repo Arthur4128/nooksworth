@@ -4,6 +4,10 @@
 
 Click the floating **A** button, see what she found, click **Tidy up**. Don't like it? Click **Undo** and every file goes back. She speaks English and Portuguese, following your Windows language.
 
+[Her drawers](#-her-drawers) · [Install](#-install) · [Tests](#-tests)
+
+**Em português:** um gaveteiro para o Windows que arruma os Downloads, mostra o que enche o disco e qual programa está prendendo um arquivo, e desfaz as arrumações. Funciona sem internet e já fala português.
+
 ## 🧰 Her drawers
 
 | Drawer | What it solves |
@@ -69,6 +73,10 @@ Another folder: `python -m nooksworth --folder "D:\Scans"`
 `python -m unittest discover -s tests -t .`
 
 The tests work on temporary folders and never touch your files.
+
+## 🤝 Contributing
+
+Found a problem or missing a drawer? [Open an issue](https://github.com/Arthur4128/nooksworth/issues) with your Windows version and what you expected. If she tidied your Downloads, a star helps other people find her.
 
 ## 📄 License
 
